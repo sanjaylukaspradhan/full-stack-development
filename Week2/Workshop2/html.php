@@ -6,6 +6,29 @@
     <title>Student Learning Resource Platform</title>
     <link rel="stylesheet" href="style.css">
 </head>
+<?php
+        $courses=[
+            [
+                "title"=> "HTML Course",
+                "description" => "Learn the fundamentals of web development using HTML.
+                            Create web pages with headings, paragraphs, images,
+                            links, forms, tables, and semantic elements."
+            ],
+            [
+                "title"=> "CSS Course",
+                "description" => "Learn how to style web pages using CSS.
+                                        Apply colors, fonts, borders, layouts, spacing,
+                                        animations, and responsive designs."
+            ],
+            [
+                "title"=> "JavaScript Course",
+                "description" =>  "Learn how to add functionality and interactivity
+                                        to websites. Work with buttons, forms,
+                                        events, and dynamic content."
+            ]
+        ];
+
+?>
 
 <body>
 
@@ -21,7 +44,7 @@
     <center style="margin-top:-150px;">
         <h1 style="font-size:50px;">Welcome to My Website</h1>
         <h2 style="font-size:30px;">This is a HTML Page</h2>
-    </center>
+    </center>   
 
     <nav>
         <ul>
@@ -45,37 +68,17 @@
         <table border="1" cellpadding="15">
 
             <tr>
-
+<?php foreach ($courses as $course): ?>
                 <td>
-                    <h3>HTML Course</h3>
+                    
+                    <h3><?= $course["title"] ?></h3>
 
                     <p>
-                        Learn the fundamentals of web development using HTML.
-                        Create web pages with headings, paragraphs, images,
-                        links, forms, tables, and semantic elements.
+                      <?= $course["description"] ?>
                     </p>
+                   
                 </td>
-
-                <td>
-                    <h3>CSS Course</h3>
-
-                    <p>
-                        Learn how to style web pages using CSS.
-                        Apply colors, fonts, borders, layouts, spacing,
-                        animations, and responsive designs.
-                    </p>
-                </td>
-
-                <td>
-                    <h3>JavaScript Course</h3>
-
-                    <p>
-                        Learn how to add functionality and interactivity
-                        to websites. Work with buttons, forms,
-                        events, and dynamic content.
-                    </p>
-                </td>
-
+ <?php endforeach; ?>
             </tr>
 
         </table>
