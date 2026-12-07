@@ -1,147 +1,141 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Learning Resource Platform</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Learning Resource Platform</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+   $courses = [
+$courses = [
+    ["title" => "HTML Basics", "lessons" => 5, "rating" => 5, "type" => "HTML"],
+    ["title" => "CSS Styling", "lessons" => 6, "rating" => 6, "type" => "CSS"],
+    ["title" => "JavaScript Fundamentals", "lessons" => 7, "rating" => 7, "type" => "JavaScript"],
+    ["title" => "HTML Forms", "lessons" => 5, "rating" => 5, "type" => "HTML"],
+    ["title" => "CSS Layouts", "lessons" => 6, "rating" => 6, "type" => "CSS"],
+    ["title" => "JavaScript Events", "lessons" => 7, "rating" => 7, "type" => "JavaScript"]
+];
 <?php
-        $courses=[
-            [
-                "title"=> "HTML Course",
-                "description" => "Learn the fundamentals of web development using HTML.
-                            Create web pages with headings, paragraphs, images,
-                            links, forms, tables, and semantic elements."
-            ],
-            [
-                "title"=> "CSS Course",
-                "description" => "Learn how to style web pages using CSS.
-                                        Apply colors, fonts, borders, layouts, spacing,
-                                        animations, and responsive designs."
-            ],
-            [
-                "title"=> "JavaScript Course",
-                "description" =>  "Learn how to add functionality and interactivity
-                                        to websites. Work with buttons, forms,
-                                        events, and dynamic content."
-            ]
-        ];
 
-?>
 
-<body>
 
-<header id="top">
+    <body>
 
-    <div align="right">
-        <img src="https://heraldcollege.edu.np/images/footer/footer-logo-dark.svg"
-             alt="Herald College Logo"
-             width="150"
-             height="150">
-    </div>
+    <header id="top">
 
-    <center style="margin-top:-150px;">
-        <h1 style="font-size:50px;">Welcome to My Website</h1>
-        <h2 style="font-size:30px;">This is a HTML Page</h2>
-    </center>   
+        <div align="right">
+            <img src="https://heraldcollege.edu.np/images/footer/footer-logo-dark.svg"
+                 alt="Herald College Logo"
+                 width="150"
+                 height="150">
+        </div>
 
-    <nav>
-        <ul>
-            <li><a href="#top">Home</a></li>
-            <li><a href="#courses">Courses</a></li>
-            <li><a href="#resources">Resources</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+        <center style="margin-top:-150px;">
+            <h1 style="font-size:50px;">Welcome to My Website</h1>
+            <h2 style="font-size:30px;">This is a HTML Page</h2>
+        </center>   
 
-</header>
+        <nav>
+            <ul>
+                <li><a href="#top">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
 
-<hr>
+    </header>
 
-<main>
+    <hr>
 
-    <section id="courses">
+    <main>
 
-        <h2>Courses</h2>
+        <section id="courses">
 
-        <table border="1" cellpadding="15">
+            <h2>Courses</h2>
 
-            <tr>
-<?php foreach ($courses as $course): ?>
-                <td>
-                    
-                    <h3><?= $course["title"] ?></h3>
+            <table border="1" cellpadding="15">
 
-                    <p>
-                      <?= $course["description"] ?>
-                    </p>
-                   
-                </td>
- <?php endforeach; ?>
-            </tr>
+                <tr>
+    <?php foreach ($courses as $course): ?>
+                    <td>
+                        
+                        <h3><?= $course["title"] ?></h3>
 
-        </table>
+                        <p><?= $course["description"] ?></p>
 
-    </section>
+                        <p><strong>Duration:</strong> <?= $course["duration"] ?></p>
 
-    <br><br>
+                        <p><strong>Rating:</strong> <?= $course["rating"] ?></p>
 
-    <section id="resources">
+                        <p><strong>Type:</strong> <?= $course["type"] ?></p>
+                       
+                    </td>
+     <?php endforeach; ?>
+                </tr>
 
-        <h2>Resources</h2>
+            </table>
 
-        <ul>
-            <li>Lecture Notes</li>
-            <li>Practice Questions</li>
-            <li>Online Platforms</li>
-        </ul>
+        </section>
 
-        <table>
+        <br><br>
 
-            <tr>
+        <section id="resources">
 
-                <td>
+            <h2>Resources</h2>
 
-                    <figure>
-                        <img src="study.jpg"
-                             alt="Students Using Learning Resources"
-                             width="500">
+            <ul>
+                <li>Lecture Notes</li>
+                <li>Practice Questions</li>
+                <li>Online Platforms</li>
+            </ul>
 
-                        <figcaption>
-                            Students using learning resources.
-                        </figcaption>
-                    </figure>
+            <table>
 
-                </td>
+                <tr>
 
-                <td>
+                    <td>
 
-                    <h3>Video Tutorial</h3>
+                        <figure>
+                            <img src="study.jpg"
+                                 alt="Students Using Learning Resources"
+                                 width="500">
 
-                    <video width="400" controls>
-                        <source src="video.mp4" type="video/mp4">
-                    </video>
+                            <figcaption>
+                                Students using learning resources.
+                            </figcaption>
+                        </figure>
 
-                </td>
+                    </td>
 
-            </tr>
+                    <td>
 
-        </table>
+                        <h3>Video Tutorial</h3>
 
-    </section>
+                        <video width="400" controls>
+                            <source src="video.mp4" type="video/mp4">
+                        </video>
 
-</main>
+                    </td>
 
-<footer id="contact">
+                </tr>
 
-    <h2>Contact</h2>
+            </table>
 
-    <p>Email: info@heraldcollege.edu.np</p>
+        </section>
 
-    <p>Phone: +977 01-5970120</p>
+    </main>
 
-</footer>
+    <footer id="contact">
 
-</body>
-</html>
+        <h2>Contact</h2>
+
+        <p>Email: info@heraldcollege.edu.np</p>
+
+        <p>Phone: +977 01-5970120</p>
+
+    </footer>
+
+    </body>
+    </html>
+   
